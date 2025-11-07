@@ -1,0 +1,59 @@
+<div class="col-12" *ngIf="document">
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label for="firstName">Primer Nombre</label>
+            <input type="text" class="form-control" id="firstName" [(ngModel)]="document.firstName" required>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label for="middleName">Segundo Nombre</label>
+            <input type="text" class="form-control" id="middleName" [(ngModel)]="document.middleName">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label for="lastName">Primer Apellido</label>
+            <input type="text" class="form-control" id="lastName" [(ngModel)]="document.lastName" required>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label for="secondLastName">Segundo Apellido</label>
+            <input type="text" class="form-control" id="secondLastName" [(ngModel)]="document.secondLastName" required>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <label for="birthDate">Fecha de Nacimiento</label>
+            <input type="date" class="form-control" id="birthDate" [(ngModel)]="document.birthDate" required>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <label for="birthPlace">Lugar de Nacimiento</label>
+            <input type="text" class="form-control" id="birthPlace" [(ngModel)]="document.birthPlace" required>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <label for="nationality">Nacionalidad</label>
+            <input type="text" class="form-control" id="nationality" [(ngModel)]="document.nationality" required>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <label for="number">Número de Documento</label>
+            <input type="number" class="form-control" id="number" [(ngModel)]="document.number" required>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <label for="issueDate">Fecha de Emisión</label>
+            <input type="date" class="form-control" id="issueDate" [(ngModel)]="document.issueDate" required>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <label for="expiryDate">Fecha de Vencimiento</label>
+            <input type="date" class="form-control" id="expiryDate" [(ngModel)]="document.expiryDate" required>
+        </div>
+    </div>
+</div>

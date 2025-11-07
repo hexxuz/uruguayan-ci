@@ -1,0 +1,57 @@
+<div class="col-12 border document-card-container">
+    <div class="row blue">
+        <div class="col-1 p-0 text-center">
+            <img src="https://www.gub.uy/ministerio-interior/sites/ministerio-interior/files/catalogo/Escudo%2520Presidencia%2520Uruguay_9.png" alt="ROU Escudo" class="w-75">
+        </div>
+        <div class="col-6 p-0">
+            <h6 class="text-uppercase mb-0">República Oriental del Uruguay</h6>
+            <p class="text-uppercase">Dirección nacional de identificación civil</p>
+        </div>
+        <div class="col-5 p-0 text-center">
+            <h6 class="mb-0">Documento de identidad</h6>
+            <p class="m-0">Carteira de Identidade</p>
+        </div>
+    </div>
+    <div class="col-12">
+        <div class="row">
+            <div class="col-4 text-center">
+                <img src="https://uxwing.com/wp-content/themes/uxwing/download/peoples-avatars/silhouette-person-icon.png" alt="" class="w-100">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/EPassport_logo.svg/1200px-EPassport_logo.svg.png" alt="" class="w-25">
+            </div>
+            <div class="col">
+                <p class="small blue mb-0">Apellido / Sobrenome</p>
+                <h6 class="mb-0 text-uppercase">{{ document?.lastName }} {{ document?.secondLastName }}</h6>
+
+                <p class="small blue mb-0">Nombre / Nome</p>
+                <h6 class="mb-0 text-uppercase">{{ document?.firstName }} {{ document?.middleName }}</h6>
+
+                <p class="small blue mb-0">Nacionalidad / Nacionalidade</p>
+                <h6 class="mb-0 text-uppercase">{{ document?.nationality }}</h6>
+
+                <p class="small blue mb-0">Fecha de Nacimiento / Data de Nascimento</p>
+                <h6 class="mb-0 text-uppercase">{{ document?.birthDate | date:'dd/MM/YYYY' }}</h6>
+
+                <p class="small blue mb-0">Lugar de Nacimiento / Local de Nascimento</p>
+                <h6 class="mb-0 text-uppercase">{{ document?.birthPlace }}</h6>
+
+                <p class="small blue mb-0">Nº de Identidad / Nº de Identidade</p>
+                <h5 class="mb-0">{{ document?.number | documentNumber }}</h5>
+
+                <div class="row p-0 m-0">
+                    <div class="col-4 p-0">
+                        <p class="small blue mb-0">Expedición / Expedicao</p>
+                        <h6 class="mb-0">{{ document?.issueDate | date:'dd/MM/YYYY' }}</h6>
+        
+                        <p class="small blue mb-0">Vencimiento / Vencimiento</p>
+                        <h6 class="mb-0">{{ document?.expiryDate | date:'dd/MM/YYYY' }}</h6>
+                    </div>
+                    <div class="col p-0 text-center">
+                        <img src="https://www.pngall.com/wp-content/uploads/14/Signature-PNG-Free-Image.png" alt="" class="w-50">
+                        <p class="small blue mb-0">Firma del Titular / Assinatura do Titular</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>

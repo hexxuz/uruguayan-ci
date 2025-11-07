@@ -1,0 +1,13 @@
+.document-card-container {
+    border-radius: 25px;
+    padding: 10px;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Sol_de_Mayo-Bandera_de_Uruguay.svg/2048px-Sol_de_Mayo-Bandera_de_Uruguay.svg.png');
+    background-position-x: 160%;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-blend-mode: lighten;
+}
+
+.blue {
+    color: blue;
+}
